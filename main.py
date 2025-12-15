@@ -28,25 +28,6 @@ def average_grade(grades: Dict[str, float]) -> float:
     return sum(grades.values()) / len(grades)
 
 
-class Rectangle:
-    """Represents a rectangle shape."""
-
-    def __init__(self, width: float, height: float):
-        if width <= 0 or height <= 0:
-            raise ValueError("Dimensions must be positive")
-        self.width = width
-        self.height = height
-
-    def area(self) -> float:
-        return self.width * self.height
-
-    def perimeter(self) -> float:
-        return 2 * (self.width + self.height)
-
-    def is_square(self) -> bool:
-        return self.width == self.height
-
-
 def print_age(age):
     print(age)
 
@@ -83,8 +64,8 @@ def check_aa_character(g):
         return False
     
     
-def check_h_character(g):
-    if g=="h":
+def check_tt_character(g):
+    if g=="tt":
         return True
     else:
         return False
@@ -112,7 +93,6 @@ def check_is_even2(number):
         return True
     else:
         return False
-
 
 def check_is_even(number):
     if number %2==0:
