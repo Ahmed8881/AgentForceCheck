@@ -7,7 +7,8 @@ A simple Python file containing 12 example utility functions.
 def add(a, b):
     return a + b
 
-
+def add(a,b,c):
+    return a+b+c
 # 2. Subtract two numbers
 def subtract(a, b):
     return a - b
