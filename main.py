@@ -106,6 +106,12 @@ def check_is_even1(number):
         return True
     else:
         return False
+        
+def check_is_even2(number):
+    if number %2==0:
+        return True
+    else:
+        return False
 
 
 def check_is_even(number):
