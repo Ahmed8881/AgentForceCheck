@@ -1,86 +1,108 @@
-"""
-utils_12_functions.py
-A simple Python file containing 12 example utility functions.
-"""
+import math
+from typing import List, Dict
 
-# 1. Add two numbers
-def add(a, b):
+
+def add_numbers(a: int, b: int) -> int:
+    """Returns the sum of two numbers."""
     return a + b
 
-def add(a,b,c):
-    return a+b+c
-# 2. Subtract two numbers
-def subtract(a, b):
-    return a - b
+
+def factorial(n: int) -> int:
+    """Returns the factorial of a number."""
+    if n < 0:
+        raise ValueError("Negative numbers not allowed")
+    return math.prod(range(1, n + 1)) if n else 1
 
 
-# 3. Multiply two numbers
-def multiply(a, b):
-    return a * b
-
-
-# 4. Divide two numbers (safe)
-def divide(a, b):
-    if b == 0:
-        return None
-    return a / b
-
-
-# 5. Check if a number is even
-def is_even(n):
-    return n % 2 == 0
-
-
-# 6. Find maximum in a list
-def find_max(numbers):
+def find_max(numbers: List[int]) -> int:
+    """Returns the maximum value in a list."""
     if not numbers:
-        return None
+        raise ValueError("Empty list")
     return max(numbers)
 
 
-# 7. Find minimum in a list
-def find_min(numbers):
-    if not numbers:
-        return None
-    return min(numbers)
+def average_grade(grades: Dict[str, float]) -> float:
+    """Calculates average from a dictionary of grades."""
+    if not grades:
+        raise ValueError("No grades provided")
+    return sum(grades.values()) / len(grades)
 
 
-# 8. Reverse a string
-def reverse_string(text):
-    return text[::-1]
+class Rectangle:
+    """Represents a rectangle shape."""
+
+    def __init__(self, width: float, height: float):
+        if width <= 0 or height <= 0:
+            raise ValueError("Dimensions must be positive")
+        self.width = width
+        self.height = height
+
+    def area(self) -> float:
+        return self.width * self.height
+
+    def perimeter(self) -> float:
+        return 2 * (self.width + self.height)
+
+    def is_square(self) -> bool:
+        return self.width == self.height
 
 
-# 9. Count vowels in a string
-def count_vowels(text):
-    vowels = "aeiouAEIOU"
-    return sum(1 for ch in text if ch in vowels)
+def print_age(age):
+    print(age)
+
+def print_banana(f):
+    print(f)
 
 
-# 10. Calculate factorial
-def factorial(n):
-    if n < 0:
-        return None
-    result = 1
-    for i in range(1, n + 1):
-        result *= i
-    return result
 
-
-# 11. Check if a number is prime
-def is_prime(n):
-    if n <= 1:
+    
+def check_a_character(g):
+    if g=="a":
+        return True
+    else:
         return False
-    for i in range(2, int(n ** 0.5) + 1):
-        if n % i == 0:
-            return False
-    return True
 
-
-# 12. Generate Fibonacci series up to n terms
-def fibonacci(n):
-    if n <= 0:
-        return []
-    series = [0, 1]
-    while len(series) < n:
-        series.append(series[-1] + series[-2])
-    return series[:n]
+    
+def check_u_character(g):
+    if g=="u":
+        return True
+    else:
+        return False
+    
+def check_jj_character(g):
+    if g=="jj":
+        return True
+    else:
+        return False
+    
+    
+def check_aa_character(g):
+    if g=="aa":
+        return True
+    else:
+        return False
+    
+    
+def check_h_character(g):
+    if g=="h":
+        return True
+    else:
+        return False
+    
+def check_j_character(g):
+    if g=="j":
+        return True
+    else:
+        return False
+    
+def check_k_character(g):
+    if g=="k":
+        return True
+    else:
+        return False
+    
+def check_is_even(number):
+    if number %2==0:
+        return True
+    else:
+        return False
