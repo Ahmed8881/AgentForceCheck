@@ -21,37 +21,7 @@ def find_max(numbers: List[int]) -> int:
     return max(numbers)
 
 
-def average_grade(grades: Dict[str, float]) -> float:
-    """Calculates average from a dictionary of grades."""
-    if not grades:
-        raise ValueError("No grades provided")
-    return sum(grades.values()) / len(grades)
 
-
-class Rectangle:
-    """Represents a rectangle shape."""
-
-    def __init__(self, width: float, height: float):
-        if width <= 0 or height <= 0:
-            raise ValueError("Dimensions must be positive")
-        self.width = width
-        self.height = height
-
-    def area(self) -> float:
-        return self.width * self.height
-
-    def perimeter(self) -> float:
-        return 2 * (self.width + self.height)
-
-    def is_square(self) -> bool:
-        return self.width == self.height
-
-
-def print_age(age):
-    print(age)
-
-def print_banana(f):
-    print(f)
 
 
 
@@ -97,6 +67,12 @@ def check_j_character(g):
     
 def check_k_character(g):
     if g=="k":
+        return True
+    else:
+        return False
+    
+def check_jj_character(g):
+    if g=="jj":
         return True
     else:
         return False
